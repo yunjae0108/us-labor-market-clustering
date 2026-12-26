@@ -1,0 +1,346 @@
+experiment,epsilon,silhouette,sector_code,cluster,sector_name
+Full_MoM,0.9,-0.0007691632855077765,11,0,Management Occupations
+Full_MoM,0.9,-0.0007691632855077765,13,0,Business and Financial Operations Occupations
+Full_MoM,0.9,-0.0007691632855077765,15,0,Computer and Mathematical Occupations
+Full_MoM,0.9,-0.0007691632855077765,17,0,Architecture and Engineering Occupations
+Full_MoM,0.9,-0.0007691632855077765,19,0,"Life, Physical, and Social Science Occupations"
+Full_MoM,0.9,-0.0007691632855077765,21,0,Community and Social Service Occupations
+Full_MoM,0.9,-0.0007691632855077765,23,0,Legal Occupations
+Full_MoM,0.9,-0.0007691632855077765,25,0,Educational Instruction and Library Occupations
+Full_MoM,0.9,-0.0007691632855077765,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Full_MoM,0.9,-0.0007691632855077765,29,0,Healthcare Practitioners and Technical Occupations
+Full_MoM,0.9,-0.0007691632855077765,31,0,Healthcare Support Occupations
+Full_MoM,0.9,-0.0007691632855077765,33,1,Protective Service Occupations
+Full_MoM,0.9,-0.0007691632855077765,35,0,Food Preparation and Serving Related Occupations
+Full_MoM,0.9,-0.0007691632855077765,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Full_MoM,0.9,-0.0007691632855077765,39,0,Personal Care and Service Occupations
+Full_MoM,0.9,-0.0007691632855077765,41,0,Sales and Related Occupations
+Full_MoM,0.9,-0.0007691632855077765,43,0,Office and Administrative Support Occupations
+Full_MoM,0.9,-0.0007691632855077765,45,0,"Farming, Fishing, and Forestry Occupations"
+Full_MoM,0.9,-0.0007691632855077765,47,1,Construction and Extraction Occupations
+Full_MoM,0.9,-0.0007691632855077765,49,0,"Installation, Maintenance, and Repair Occupations"
+Full_MoM,0.9,-0.0007691632855077765,51,1,Production Occupations
+Full_MoM,0.9,-0.0007691632855077765,53,0,Transportation and Material Moving Occupations
+Full_MoM,0.9,-0.0007691632855077765,55,0,Military Specific Occupations
+Full_MoM,1.0,0.06620472984307621,11,0,Management Occupations
+Full_MoM,1.0,0.06620472984307621,13,0,Business and Financial Operations Occupations
+Full_MoM,1.0,0.06620472984307621,15,0,Computer and Mathematical Occupations
+Full_MoM,1.0,0.06620472984307621,17,0,Architecture and Engineering Occupations
+Full_MoM,1.0,0.06620472984307621,19,0,"Life, Physical, and Social Science Occupations"
+Full_MoM,1.0,0.06620472984307621,21,0,Community and Social Service Occupations
+Full_MoM,1.0,0.06620472984307621,23,0,Legal Occupations
+Full_MoM,1.0,0.06620472984307621,25,0,Educational Instruction and Library Occupations
+Full_MoM,1.0,0.06620472984307621,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Full_MoM,1.0,0.06620472984307621,29,0,Healthcare Practitioners and Technical Occupations
+Full_MoM,1.0,0.06620472984307621,31,0,Healthcare Support Occupations
+Full_MoM,1.0,0.06620472984307621,33,0,Protective Service Occupations
+Full_MoM,1.0,0.06620472984307621,35,0,Food Preparation and Serving Related Occupations
+Full_MoM,1.0,0.06620472984307621,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Full_MoM,1.0,0.06620472984307621,39,0,Personal Care and Service Occupations
+Full_MoM,1.0,0.06620472984307621,41,0,Sales and Related Occupations
+Full_MoM,1.0,0.06620472984307621,43,0,Office and Administrative Support Occupations
+Full_MoM,1.0,0.06620472984307621,45,0,"Farming, Fishing, and Forestry Occupations"
+Full_MoM,1.0,0.06620472984307621,47,1,Construction and Extraction Occupations
+Full_MoM,1.0,0.06620472984307621,49,0,"Installation, Maintenance, and Repair Occupations"
+Full_MoM,1.0,0.06620472984307621,51,0,Production Occupations
+Full_MoM,1.0,0.06620472984307621,53,0,Transportation and Material Moving Occupations
+Full_MoM,1.0,0.06620472984307621,55,0,Military Specific Occupations
+Full_MoM,1.1,0.2693094681302089,11,0,Management Occupations
+Full_MoM,1.1,0.2693094681302089,13,0,Business and Financial Operations Occupations
+Full_MoM,1.1,0.2693094681302089,15,0,Computer and Mathematical Occupations
+Full_MoM,1.1,0.2693094681302089,17,0,Architecture and Engineering Occupations
+Full_MoM,1.1,0.2693094681302089,19,0,"Life, Physical, and Social Science Occupations"
+Full_MoM,1.1,0.2693094681302089,21,0,Community and Social Service Occupations
+Full_MoM,1.1,0.2693094681302089,23,0,Legal Occupations
+Full_MoM,1.1,0.2693094681302089,25,0,Educational Instruction and Library Occupations
+Full_MoM,1.1,0.2693094681302089,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Full_MoM,1.1,0.2693094681302089,29,0,Healthcare Practitioners and Technical Occupations
+Full_MoM,1.1,0.2693094681302089,31,0,Healthcare Support Occupations
+Full_MoM,1.1,0.2693094681302089,33,0,Protective Service Occupations
+Full_MoM,1.1,0.2693094681302089,35,1,Food Preparation and Serving Related Occupations
+Full_MoM,1.1,0.2693094681302089,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Full_MoM,1.1,0.2693094681302089,39,0,Personal Care and Service Occupations
+Full_MoM,1.1,0.2693094681302089,41,0,Sales and Related Occupations
+Full_MoM,1.1,0.2693094681302089,43,0,Office and Administrative Support Occupations
+Full_MoM,1.1,0.2693094681302089,45,0,"Farming, Fishing, and Forestry Occupations"
+Full_MoM,1.1,0.2693094681302089,47,0,Construction and Extraction Occupations
+Full_MoM,1.1,0.2693094681302089,49,0,"Installation, Maintenance, and Repair Occupations"
+Full_MoM,1.1,0.2693094681302089,51,0,Production Occupations
+Full_MoM,1.1,0.2693094681302089,53,0,Transportation and Material Moving Occupations
+Full_MoM,1.1,0.2693094681302089,55,0,Military Specific Occupations
+Full_MoM,1.2,0.2693094681302089,11,0,Management Occupations
+Full_MoM,1.2,0.2693094681302089,13,0,Business and Financial Operations Occupations
+Full_MoM,1.2,0.2693094681302089,15,0,Computer and Mathematical Occupations
+Full_MoM,1.2,0.2693094681302089,17,0,Architecture and Engineering Occupations
+Full_MoM,1.2,0.2693094681302089,19,0,"Life, Physical, and Social Science Occupations"
+Full_MoM,1.2,0.2693094681302089,21,0,Community and Social Service Occupations
+Full_MoM,1.2,0.2693094681302089,23,0,Legal Occupations
+Full_MoM,1.2,0.2693094681302089,25,0,Educational Instruction and Library Occupations
+Full_MoM,1.2,0.2693094681302089,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Full_MoM,1.2,0.2693094681302089,29,0,Healthcare Practitioners and Technical Occupations
+Full_MoM,1.2,0.2693094681302089,31,0,Healthcare Support Occupations
+Full_MoM,1.2,0.2693094681302089,33,0,Protective Service Occupations
+Full_MoM,1.2,0.2693094681302089,35,1,Food Preparation and Serving Related Occupations
+Full_MoM,1.2,0.2693094681302089,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Full_MoM,1.2,0.2693094681302089,39,0,Personal Care and Service Occupations
+Full_MoM,1.2,0.2693094681302089,41,0,Sales and Related Occupations
+Full_MoM,1.2,0.2693094681302089,43,0,Office and Administrative Support Occupations
+Full_MoM,1.2,0.2693094681302089,45,0,"Farming, Fishing, and Forestry Occupations"
+Full_MoM,1.2,0.2693094681302089,47,0,Construction and Extraction Occupations
+Full_MoM,1.2,0.2693094681302089,49,0,"Installation, Maintenance, and Repair Occupations"
+Full_MoM,1.2,0.2693094681302089,51,0,Production Occupations
+Full_MoM,1.2,0.2693094681302089,53,0,Transportation and Material Moving Occupations
+Full_MoM,1.2,0.2693094681302089,55,0,Military Specific Occupations
+Full_MoM,1.3,0.36913801964093784,11,0,Management Occupations
+Full_MoM,1.3,0.36913801964093784,13,0,Business and Financial Operations Occupations
+Full_MoM,1.3,0.36913801964093784,15,0,Computer and Mathematical Occupations
+Full_MoM,1.3,0.36913801964093784,17,0,Architecture and Engineering Occupations
+Full_MoM,1.3,0.36913801964093784,19,0,"Life, Physical, and Social Science Occupations"
+Full_MoM,1.3,0.36913801964093784,21,0,Community and Social Service Occupations
+Full_MoM,1.3,0.36913801964093784,23,0,Legal Occupations
+Full_MoM,1.3,0.36913801964093784,25,0,Educational Instruction and Library Occupations
+Full_MoM,1.3,0.36913801964093784,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Full_MoM,1.3,0.36913801964093784,29,0,Healthcare Practitioners and Technical Occupations
+Full_MoM,1.3,0.36913801964093784,31,0,Healthcare Support Occupations
+Full_MoM,1.3,0.36913801964093784,33,0,Protective Service Occupations
+Full_MoM,1.3,0.36913801964093784,35,0,Food Preparation and Serving Related Occupations
+Full_MoM,1.3,0.36913801964093784,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Full_MoM,1.3,0.36913801964093784,39,0,Personal Care and Service Occupations
+Full_MoM,1.3,0.36913801964093784,41,0,Sales and Related Occupations
+Full_MoM,1.3,0.36913801964093784,43,0,Office and Administrative Support Occupations
+Full_MoM,1.3,0.36913801964093784,45,1,"Farming, Fishing, and Forestry Occupations"
+Full_MoM,1.3,0.36913801964093784,47,0,Construction and Extraction Occupations
+Full_MoM,1.3,0.36913801964093784,49,0,"Installation, Maintenance, and Repair Occupations"
+Full_MoM,1.3,0.36913801964093784,51,0,Production Occupations
+Full_MoM,1.3,0.36913801964093784,53,0,Transportation and Material Moving Occupations
+Full_MoM,1.3,0.36913801964093784,55,0,Military Specific Occupations
+Filtered_MoM,0.9,0.2588532592314488,11,0,Management Occupations
+Filtered_MoM,0.9,0.2588532592314488,13,0,Business and Financial Operations Occupations
+Filtered_MoM,0.9,0.2588532592314488,15,0,Computer and Mathematical Occupations
+Filtered_MoM,0.9,0.2588532592314488,17,0,Architecture and Engineering Occupations
+Filtered_MoM,0.9,0.2588532592314488,19,0,"Life, Physical, and Social Science Occupations"
+Filtered_MoM,0.9,0.2588532592314488,21,0,Community and Social Service Occupations
+Filtered_MoM,0.9,0.2588532592314488,23,0,Legal Occupations
+Filtered_MoM,0.9,0.2588532592314488,25,0,Educational Instruction and Library Occupations
+Filtered_MoM,0.9,0.2588532592314488,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Filtered_MoM,0.9,0.2588532592314488,29,0,Healthcare Practitioners and Technical Occupations
+Filtered_MoM,0.9,0.2588532592314488,31,0,Healthcare Support Occupations
+Filtered_MoM,0.9,0.2588532592314488,33,1,Protective Service Occupations
+Filtered_MoM,0.9,0.2588532592314488,35,0,Food Preparation and Serving Related Occupations
+Filtered_MoM,0.9,0.2588532592314488,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Filtered_MoM,0.9,0.2588532592314488,39,0,Personal Care and Service Occupations
+Filtered_MoM,0.9,0.2588532592314488,41,0,Sales and Related Occupations
+Filtered_MoM,0.9,0.2588532592314488,43,0,Office and Administrative Support Occupations
+Filtered_MoM,0.9,0.2588532592314488,45,0,"Farming, Fishing, and Forestry Occupations"
+Filtered_MoM,0.9,0.2588532592314488,47,0,Construction and Extraction Occupations
+Filtered_MoM,0.9,0.2588532592314488,49,0,"Installation, Maintenance, and Repair Occupations"
+Filtered_MoM,0.9,0.2588532592314488,51,0,Production Occupations
+Filtered_MoM,0.9,0.2588532592314488,53,0,Transportation and Material Moving Occupations
+Filtered_MoM,0.9,0.2588532592314488,55,0,Military Specific Occupations
+Filtered_MoM,1.0,0.3650250685668133,11,0,Management Occupations
+Filtered_MoM,1.0,0.3650250685668133,13,0,Business and Financial Operations Occupations
+Filtered_MoM,1.0,0.3650250685668133,15,0,Computer and Mathematical Occupations
+Filtered_MoM,1.0,0.3650250685668133,17,0,Architecture and Engineering Occupations
+Filtered_MoM,1.0,0.3650250685668133,19,0,"Life, Physical, and Social Science Occupations"
+Filtered_MoM,1.0,0.3650250685668133,21,0,Community and Social Service Occupations
+Filtered_MoM,1.0,0.3650250685668133,23,0,Legal Occupations
+Filtered_MoM,1.0,0.3650250685668133,25,0,Educational Instruction and Library Occupations
+Filtered_MoM,1.0,0.3650250685668133,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Filtered_MoM,1.0,0.3650250685668133,29,0,Healthcare Practitioners and Technical Occupations
+Filtered_MoM,1.0,0.3650250685668133,31,0,Healthcare Support Occupations
+Filtered_MoM,1.0,0.3650250685668133,33,0,Protective Service Occupations
+Filtered_MoM,1.0,0.3650250685668133,35,0,Food Preparation and Serving Related Occupations
+Filtered_MoM,1.0,0.3650250685668133,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Filtered_MoM,1.0,0.3650250685668133,39,0,Personal Care and Service Occupations
+Filtered_MoM,1.0,0.3650250685668133,41,0,Sales and Related Occupations
+Filtered_MoM,1.0,0.3650250685668133,43,0,Office and Administrative Support Occupations
+Filtered_MoM,1.0,0.3650250685668133,45,1,"Farming, Fishing, and Forestry Occupations"
+Filtered_MoM,1.0,0.3650250685668133,47,0,Construction and Extraction Occupations
+Filtered_MoM,1.0,0.3650250685668133,49,0,"Installation, Maintenance, and Repair Occupations"
+Filtered_MoM,1.0,0.3650250685668133,51,0,Production Occupations
+Filtered_MoM,1.0,0.3650250685668133,53,0,Transportation and Material Moving Occupations
+Filtered_MoM,1.0,0.3650250685668133,55,0,Military Specific Occupations
+Filtered_MoM,1.1,0.3650250685668133,11,0,Management Occupations
+Filtered_MoM,1.1,0.3650250685668133,13,0,Business and Financial Operations Occupations
+Filtered_MoM,1.1,0.3650250685668133,15,0,Computer and Mathematical Occupations
+Filtered_MoM,1.1,0.3650250685668133,17,0,Architecture and Engineering Occupations
+Filtered_MoM,1.1,0.3650250685668133,19,0,"Life, Physical, and Social Science Occupations"
+Filtered_MoM,1.1,0.3650250685668133,21,0,Community and Social Service Occupations
+Filtered_MoM,1.1,0.3650250685668133,23,0,Legal Occupations
+Filtered_MoM,1.1,0.3650250685668133,25,0,Educational Instruction and Library Occupations
+Filtered_MoM,1.1,0.3650250685668133,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Filtered_MoM,1.1,0.3650250685668133,29,0,Healthcare Practitioners and Technical Occupations
+Filtered_MoM,1.1,0.3650250685668133,31,0,Healthcare Support Occupations
+Filtered_MoM,1.1,0.3650250685668133,33,0,Protective Service Occupations
+Filtered_MoM,1.1,0.3650250685668133,35,0,Food Preparation and Serving Related Occupations
+Filtered_MoM,1.1,0.3650250685668133,37,0,Building and Grounds Cleaning and Maintenance Occupations
+Filtered_MoM,1.1,0.3650250685668133,39,0,Personal Care and Service Occupations
+Filtered_MoM,1.1,0.3650250685668133,41,0,Sales and Related Occupations
+Filtered_MoM,1.1,0.3650250685668133,43,0,Office and Administrative Support Occupations
+Filtered_MoM,1.1,0.3650250685668133,45,1,"Farming, Fishing, and Forestry Occupations"
+Filtered_MoM,1.1,0.3650250685668133,47,0,Construction and Extraction Occupations
+Filtered_MoM,1.1,0.3650250685668133,49,0,"Installation, Maintenance, and Repair Occupations"
+Filtered_MoM,1.1,0.3650250685668133,51,0,Production Occupations
+Filtered_MoM,1.1,0.3650250685668133,53,0,Transportation and Material Moving Occupations
+Filtered_MoM,1.1,0.3650250685668133,55,0,Military Specific Occupations
+Filtered_MoM,1.2,0.3715206526445652,11,1,Management Occupations
+Filtered_MoM,1.2,0.3715206526445652,13,1,Business and Financial Operations Occupations
+Filtered_MoM,1.2,0.3715206526445652,15,1,Computer and Mathematical Occupations
+Filtered_MoM,1.2,0.3715206526445652,17,1,Architecture and Engineering Occupations
+Filtered_MoM,1.2,0.3715206526445652,19,1,"Life, Physical, and Social Science Occupations"
+Filtered_MoM,1.2,0.3715206526445652,21,1,Community and Social Service Occupations
+Filtered_MoM,1.2,0.3715206526445652,23,1,Legal Occupations
+Filtered_MoM,1.2,0.3715206526445652,25,1,Educational Instruction and Library Occupations
+Filtered_MoM,1.2,0.3715206526445652,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Filtered_MoM,1.2,0.3715206526445652,29,1,Healthcare Practitioners and Technical Occupations
+Filtered_MoM,1.2,0.3715206526445652,31,1,Healthcare Support Occupations
+Filtered_MoM,1.2,0.3715206526445652,33,1,Protective Service Occupations
+Filtered_MoM,1.2,0.3715206526445652,35,1,Food Preparation and Serving Related Occupations
+Filtered_MoM,1.2,0.3715206526445652,37,1,Building and Grounds Cleaning and Maintenance Occupations
+Filtered_MoM,1.2,0.3715206526445652,39,1,Personal Care and Service Occupations
+Filtered_MoM,1.2,0.3715206526445652,41,1,Sales and Related Occupations
+Filtered_MoM,1.2,0.3715206526445652,43,1,Office and Administrative Support Occupations
+Filtered_MoM,1.2,0.3715206526445652,45,1,"Farming, Fishing, and Forestry Occupations"
+Filtered_MoM,1.2,0.3715206526445652,47,1,Construction and Extraction Occupations
+Filtered_MoM,1.2,0.3715206526445652,49,1,"Installation, Maintenance, and Repair Occupations"
+Filtered_MoM,1.2,0.3715206526445652,51,1,Production Occupations
+Filtered_MoM,1.2,0.3715206526445652,53,1,Transportation and Material Moving Occupations
+Filtered_MoM,1.2,0.3715206526445652,55,0,Military Specific Occupations
+Filtered_MoM,1.3,0.3715206526445652,11,1,Management Occupations
+Filtered_MoM,1.3,0.3715206526445652,13,1,Business and Financial Operations Occupations
+Filtered_MoM,1.3,0.3715206526445652,15,1,Computer and Mathematical Occupations
+Filtered_MoM,1.3,0.3715206526445652,17,1,Architecture and Engineering Occupations
+Filtered_MoM,1.3,0.3715206526445652,19,1,"Life, Physical, and Social Science Occupations"
+Filtered_MoM,1.3,0.3715206526445652,21,1,Community and Social Service Occupations
+Filtered_MoM,1.3,0.3715206526445652,23,1,Legal Occupations
+Filtered_MoM,1.3,0.3715206526445652,25,1,Educational Instruction and Library Occupations
+Filtered_MoM,1.3,0.3715206526445652,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+Filtered_MoM,1.3,0.3715206526445652,29,1,Healthcare Practitioners and Technical Occupations
+Filtered_MoM,1.3,0.3715206526445652,31,1,Healthcare Support Occupations
+Filtered_MoM,1.3,0.3715206526445652,33,1,Protective Service Occupations
+Filtered_MoM,1.3,0.3715206526445652,35,1,Food Preparation and Serving Related Occupations
+Filtered_MoM,1.3,0.3715206526445652,37,1,Building and Grounds Cleaning and Maintenance Occupations
+Filtered_MoM,1.3,0.3715206526445652,39,1,Personal Care and Service Occupations
+Filtered_MoM,1.3,0.3715206526445652,41,1,Sales and Related Occupations
+Filtered_MoM,1.3,0.3715206526445652,43,1,Office and Administrative Support Occupations
+Filtered_MoM,1.3,0.3715206526445652,45,1,"Farming, Fishing, and Forestry Occupations"
+Filtered_MoM,1.3,0.3715206526445652,47,1,Construction and Extraction Occupations
+Filtered_MoM,1.3,0.3715206526445652,49,1,"Installation, Maintenance, and Repair Occupations"
+Filtered_MoM,1.3,0.3715206526445652,51,1,Production Occupations
+Filtered_MoM,1.3,0.3715206526445652,53,1,Transportation and Material Moving Occupations
+Filtered_MoM,1.3,0.3715206526445652,55,0,Military Specific Occupations
+MA3,3.0,0.21494949709328884,11,0,Management Occupations
+MA3,3.0,0.21494949709328884,13,1,Business and Financial Operations Occupations
+MA3,3.0,0.21494949709328884,15,1,Computer and Mathematical Occupations
+MA3,3.0,0.21494949709328884,17,0,Architecture and Engineering Occupations
+MA3,3.0,0.21494949709328884,19,0,"Life, Physical, and Social Science Occupations"
+MA3,3.0,0.21494949709328884,21,0,Community and Social Service Occupations
+MA3,3.0,0.21494949709328884,23,0,Legal Occupations
+MA3,3.0,0.21494949709328884,25,0,Educational Instruction and Library Occupations
+MA3,3.0,0.21494949709328884,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+MA3,3.0,0.21494949709328884,29,0,Healthcare Practitioners and Technical Occupations
+MA3,3.0,0.21494949709328884,31,1,Healthcare Support Occupations
+MA3,3.0,0.21494949709328884,33,0,Protective Service Occupations
+MA3,3.0,0.21494949709328884,35,0,Food Preparation and Serving Related Occupations
+MA3,3.0,0.21494949709328884,37,0,Building and Grounds Cleaning and Maintenance Occupations
+MA3,3.0,0.21494949709328884,39,1,Personal Care and Service Occupations
+MA3,3.0,0.21494949709328884,41,1,Sales and Related Occupations
+MA3,3.0,0.21494949709328884,43,1,Office and Administrative Support Occupations
+MA3,3.0,0.21494949709328884,45,1,"Farming, Fishing, and Forestry Occupations"
+MA3,3.0,0.21494949709328884,47,0,Construction and Extraction Occupations
+MA3,3.0,0.21494949709328884,49,0,"Installation, Maintenance, and Repair Occupations"
+MA3,3.0,0.21494949709328884,51,0,Production Occupations
+MA3,3.0,0.21494949709328884,53,1,Transportation and Material Moving Occupations
+MA3,3.0,0.21494949709328884,55,0,Military Specific Occupations
+MA3,3.3,0.27238305193092055,11,0,Management Occupations
+MA3,3.3,0.27238305193092055,13,1,Business and Financial Operations Occupations
+MA3,3.3,0.27238305193092055,15,1,Computer and Mathematical Occupations
+MA3,3.3,0.27238305193092055,17,0,Architecture and Engineering Occupations
+MA3,3.3,0.27238305193092055,19,0,"Life, Physical, and Social Science Occupations"
+MA3,3.3,0.27238305193092055,21,0,Community and Social Service Occupations
+MA3,3.3,0.27238305193092055,23,0,Legal Occupations
+MA3,3.3,0.27238305193092055,25,0,Educational Instruction and Library Occupations
+MA3,3.3,0.27238305193092055,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+MA3,3.3,0.27238305193092055,29,0,Healthcare Practitioners and Technical Occupations
+MA3,3.3,0.27238305193092055,31,0,Healthcare Support Occupations
+MA3,3.3,0.27238305193092055,33,0,Protective Service Occupations
+MA3,3.3,0.27238305193092055,35,0,Food Preparation and Serving Related Occupations
+MA3,3.3,0.27238305193092055,37,0,Building and Grounds Cleaning and Maintenance Occupations
+MA3,3.3,0.27238305193092055,39,1,Personal Care and Service Occupations
+MA3,3.3,0.27238305193092055,41,1,Sales and Related Occupations
+MA3,3.3,0.27238305193092055,43,1,Office and Administrative Support Occupations
+MA3,3.3,0.27238305193092055,45,0,"Farming, Fishing, and Forestry Occupations"
+MA3,3.3,0.27238305193092055,47,0,Construction and Extraction Occupations
+MA3,3.3,0.27238305193092055,49,0,"Installation, Maintenance, and Repair Occupations"
+MA3,3.3,0.27238305193092055,51,0,Production Occupations
+MA3,3.3,0.27238305193092055,53,1,Transportation and Material Moving Occupations
+MA3,3.3,0.27238305193092055,55,0,Military Specific Occupations
+MA3,3.6,0.27238305193092055,11,0,Management Occupations
+MA3,3.6,0.27238305193092055,13,1,Business and Financial Operations Occupations
+MA3,3.6,0.27238305193092055,15,1,Computer and Mathematical Occupations
+MA3,3.6,0.27238305193092055,17,0,Architecture and Engineering Occupations
+MA3,3.6,0.27238305193092055,19,0,"Life, Physical, and Social Science Occupations"
+MA3,3.6,0.27238305193092055,21,0,Community and Social Service Occupations
+MA3,3.6,0.27238305193092055,23,0,Legal Occupations
+MA3,3.6,0.27238305193092055,25,0,Educational Instruction and Library Occupations
+MA3,3.6,0.27238305193092055,27,1,"Arts, Design, Entertainment, Sports, and Media Occupations"
+MA3,3.6,0.27238305193092055,29,0,Healthcare Practitioners and Technical Occupations
+MA3,3.6,0.27238305193092055,31,0,Healthcare Support Occupations
+MA3,3.6,0.27238305193092055,33,0,Protective Service Occupations
+MA3,3.6,0.27238305193092055,35,0,Food Preparation and Serving Related Occupations
+MA3,3.6,0.27238305193092055,37,0,Building and Grounds Cleaning and Maintenance Occupations
+MA3,3.6,0.27238305193092055,39,1,Personal Care and Service Occupations
+MA3,3.6,0.27238305193092055,41,1,Sales and Related Occupations
+MA3,3.6,0.27238305193092055,43,1,Office and Administrative Support Occupations
+MA3,3.6,0.27238305193092055,45,0,"Farming, Fishing, and Forestry Occupations"
+MA3,3.6,0.27238305193092055,47,0,Construction and Extraction Occupations
+MA3,3.6,0.27238305193092055,49,0,"Installation, Maintenance, and Repair Occupations"
+MA3,3.6,0.27238305193092055,51,0,Production Occupations
+MA3,3.6,0.27238305193092055,53,1,Transportation and Material Moving Occupations
+MA3,3.6,0.27238305193092055,55,0,Military Specific Occupations
+MA3,3.9,0.2570811129636996,11,0,Management Occupations
+MA3,3.9,0.2570811129636996,13,0,Business and Financial Operations Occupations
+MA3,3.9,0.2570811129636996,15,1,Computer and Mathematical Occupations
+MA3,3.9,0.2570811129636996,17,0,Architecture and Engineering Occupations
+MA3,3.9,0.2570811129636996,19,0,"Life, Physical, and Social Science Occupations"
+MA3,3.9,0.2570811129636996,21,0,Community and Social Service Occupations
+MA3,3.9,0.2570811129636996,23,0,Legal Occupations
+MA3,3.9,0.2570811129636996,25,0,Educational Instruction and Library Occupations
+MA3,3.9,0.2570811129636996,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+MA3,3.9,0.2570811129636996,29,0,Healthcare Practitioners and Technical Occupations
+MA3,3.9,0.2570811129636996,31,0,Healthcare Support Occupations
+MA3,3.9,0.2570811129636996,33,0,Protective Service Occupations
+MA3,3.9,0.2570811129636996,35,0,Food Preparation and Serving Related Occupations
+MA3,3.9,0.2570811129636996,37,0,Building and Grounds Cleaning and Maintenance Occupations
+MA3,3.9,0.2570811129636996,39,1,Personal Care and Service Occupations
+MA3,3.9,0.2570811129636996,41,1,Sales and Related Occupations
+MA3,3.9,0.2570811129636996,43,1,Office and Administrative Support Occupations
+MA3,3.9,0.2570811129636996,45,0,"Farming, Fishing, and Forestry Occupations"
+MA3,3.9,0.2570811129636996,47,0,Construction and Extraction Occupations
+MA3,3.9,0.2570811129636996,49,0,"Installation, Maintenance, and Repair Occupations"
+MA3,3.9,0.2570811129636996,51,0,Production Occupations
+MA3,3.9,0.2570811129636996,53,1,Transportation and Material Moving Occupations
+MA3,3.9,0.2570811129636996,55,0,Military Specific Occupations
+MA3,4.2,0.2570811129636996,11,0,Management Occupations
+MA3,4.2,0.2570811129636996,13,0,Business and Financial Operations Occupations
+MA3,4.2,0.2570811129636996,15,1,Computer and Mathematical Occupations
+MA3,4.2,0.2570811129636996,17,0,Architecture and Engineering Occupations
+MA3,4.2,0.2570811129636996,19,0,"Life, Physical, and Social Science Occupations"
+MA3,4.2,0.2570811129636996,21,0,Community and Social Service Occupations
+MA3,4.2,0.2570811129636996,23,0,Legal Occupations
+MA3,4.2,0.2570811129636996,25,0,Educational Instruction and Library Occupations
+MA3,4.2,0.2570811129636996,27,0,"Arts, Design, Entertainment, Sports, and Media Occupations"
+MA3,4.2,0.2570811129636996,29,0,Healthcare Practitioners and Technical Occupations
+MA3,4.2,0.2570811129636996,31,0,Healthcare Support Occupations
+MA3,4.2,0.2570811129636996,33,0,Protective Service Occupations
+MA3,4.2,0.2570811129636996,35,0,Food Preparation and Serving Related Occupations
+MA3,4.2,0.2570811129636996,37,0,Building and Grounds Cleaning and Maintenance Occupations
+MA3,4.2,0.2570811129636996,39,1,Personal Care and Service Occupations
+MA3,4.2,0.2570811129636996,41,1,Sales and Related Occupations
+MA3,4.2,0.2570811129636996,43,1,Office and Administrative Support Occupations
+MA3,4.2,0.2570811129636996,45,0,"Farming, Fishing, and Forestry Occupations"
+MA3,4.2,0.2570811129636996,47,0,Construction and Extraction Occupations
+MA3,4.2,0.2570811129636996,49,0,"Installation, Maintenance, and Repair Occupations"
+MA3,4.2,0.2570811129636996,51,0,Production Occupations
+MA3,4.2,0.2570811129636996,53,1,Transportation and Material Moving Occupations
+MA3,4.2,0.2570811129636996,55,0,Military Specific Occupations
