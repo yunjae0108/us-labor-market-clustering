@@ -9,9 +9,9 @@ from sklearn.metrics import silhouette_score
 from scipy.sparse.csgraph import connected_components
 
 # Read data and do brief cleaning
-data = pd.read_csv('nlx_job_info_Occ8.tsv', sep = '\t', header = 0)
-name_codes = pd.read_csv('occupation_data.csv', header = 0)
-sector_codes = pd.read_csv('SOC_Structure.csv', header = 0)
+data = pd.read_csv('data/nlx_job_info_Occ8.tsv', sep = '\t', header = 0)
+name_codes = pd.read_csv('data/occupation_data.csv', header = 0)
+sector_codes = pd.read_csv('data/SOC_Structure.csv', header = 0)
 
 data = data.dropna(subset=['occ8'])
 
